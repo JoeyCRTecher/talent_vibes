@@ -1,0 +1,29 @@
+{
+  "name": "space-invaders-game",
+  "version": "1.0.0",
+  "description": "A classic Space Invaders game built with HTML5 Canvas and TypeScript",
+  "main": "dist/game.js",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "serve": "npx http-server . -p 3000 -o",
+    "dev": "npm run build:watch & npm run serve",
+    "clean": "rmdir /s /q dist 2>nul || rm -rf dist"
+  },
+  "keywords": [
+    "game",
+    "space-invaders",
+    "typescript",
+    "html5",
+    "canvas"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
